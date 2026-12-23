@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.log
+.env
+.venv/
+venv/
+.DS_Store
+settings.json
+settings.json.*
+_ui.png
+*.exe
+build/
+dist/

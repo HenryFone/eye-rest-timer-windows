@@ -1,0 +1,9 @@
+{
+  "minutes": 20,
+  "auto_loop": false,
+  "topmost": false,
+  "autostart": false,
+  "minimize_to_tray": true,
+  "alert_sound": true,
+  "alert_popup": true
+}
